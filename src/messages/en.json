@@ -1,0 +1,20 @@
+{
+  "brand": {
+    "tagline": "From Age 18 to Legend: Football Career Simulation"
+  },
+  "nav": {
+    "solo": "Solo Career",
+    "multiplayer": "1v1 Career Battle",
+    "ranked": "Ranked",
+    "leaderboard": "Leaderboard",
+    "login": "Sign In"
+  },
+  "hero": {
+    "badge": "SEASON 2026 • LIVE SIMULATION",
+    "title": "Write Your Own Football Legend",
+    "subtitle": "Start as an 18-year-old wonderkid, play for real clubs, make career-defining transfer choices, and retire at 38 as an icon.",
+    "startSolo": "Start Solo Career",
+    "startBattle": "Create 1v1 Room",
+    "guestPlay": "Play Immediately as Guest"
+  }
+}
